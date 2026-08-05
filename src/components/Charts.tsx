@@ -1,9 +1,9 @@
 import {
     LineChart, Line, BarChart, Bar,
     XAxis, YAxis, CartesianGrid, Tooltip,
-    ReferenceLine, ResponsiveContainer, Cell,
+    ReferenceLine, ResponsiveContainer,
 } from 'recharts'
-import type { MatchStats, SummaryStats } from '../types/api'
+import type { MatchStats } from '../types/api'
 
 const INK = '#1a1008'
 const RULE = '#8a7a5a'
