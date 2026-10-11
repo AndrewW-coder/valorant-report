@@ -35,6 +35,11 @@ export function ProLeaderboard() {
                 Top 10 by kills per map · Minimum 100 recorded maps ·
                 Completed matches, excluding showmatches
             </p>
+            <p style={{ fontSize: '12px', color: 'var(--rule)' }}>
+                Available records span March 8, 2021–October 4, 2026 (UTC).
+                Maps count only records with both kills and deaths.
+                This dataset may not include every VCT match.
+            </p>
 
             <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', textAlign: 'left' }}>
