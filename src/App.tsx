@@ -4,6 +4,7 @@ import { SearchBar } from './components/SearchBar'
 import { StatCards } from './components/StatCards'
 import { KDChart, HSChart, AgentChart, MapChart } from './components/Charts'
 import { WeaponDecorations } from './components/WeaponDecorations'
+import { ProLeaderboard } from './components/ProLeaderboard'
 
 const ORNAMENT_STYLE: React.CSSProperties = {
   textAlign: 'center',
@@ -43,10 +44,8 @@ export default function App() {
           <span>COMPETITIVE DIVISION — UNRANKED TO RADIANT</span>
           <span>ALL QUEUES · ALL MAPS</span>
         </div>
-
         {/* Search */}
         <div style={{ marginBottom: '16px' }}>
-          <div style={SECTION_LABEL_STYLE}>Intelligence Bureau — Player Registry</div>
           <SearchBar onSearch={search} loading={loading} error={error} />
         </div>
 
@@ -102,6 +101,10 @@ export default function App() {
             </div>
           </div>
         )}
+
+        <div style={{ marginBottom: '40px' }}>
+          <ProLeaderboard />
+        </div>
       </div>
     </>
   )

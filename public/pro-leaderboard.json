@@ -1,0 +1,92 @@
+[
+  {
+    "player_id": 3520,
+    "player_name": "ZmjjKK",
+    "games_played": 320,
+    "total_kills": 6023,
+    "total_deaths": 5070,
+    "kd_ratio": 1.19,
+    "kills_per_game": 18.82
+  },
+  {
+    "player_id": 18796,
+    "player_name": "OXY",
+    "games_played": 126,
+    "total_kills": 2354,
+    "total_deaths": 2102,
+    "kd_ratio": 1.12,
+    "kills_per_game": 18.68
+  },
+  {
+    "player_id": 8480,
+    "player_name": "aspas",
+    "games_played": 356,
+    "total_kills": 6491,
+    "total_deaths": 4994,
+    "kd_ratio": 1.3,
+    "kills_per_game": 18.23
+  },
+  {
+    "player_id": 8873,
+    "player_name": "dgzin",
+    "games_played": 151,
+    "total_kills": 2725,
+    "total_deaths": 2432,
+    "kd_ratio": 1.12,
+    "kills_per_game": 18.05
+  },
+  {
+    "player_id": 9196,
+    "player_name": "t3xture",
+    "games_played": 340,
+    "total_kills": 6119,
+    "total_deaths": 5221,
+    "kd_ratio": 1.17,
+    "kills_per_game": 18.0
+  },
+  {
+    "player_id": 5022,
+    "player_name": "Derke",
+    "games_played": 376,
+    "total_kills": 6766,
+    "total_deaths": 5736,
+    "kd_ratio": 1.18,
+    "kills_per_game": 17.99
+  },
+  {
+    "player_id": 881,
+    "player_name": "yay",
+    "games_played": 212,
+    "total_kills": 3810,
+    "total_deaths": 3155,
+    "kd_ratio": 1.21,
+    "kills_per_game": 17.97
+  },
+  {
+    "player_id": 6672,
+    "player_name": "Meiy",
+    "games_played": 184,
+    "total_kills": 3289,
+    "total_deaths": 2873,
+    "kd_ratio": 1.14,
+    "kills_per_game": 17.88
+  },
+  {
+    "player_id": 9554,
+    "player_name": "kaajak",
+    "games_played": 148,
+    "total_kills": 2643,
+    "total_deaths": 2285,
+    "kd_ratio": 1.16,
+    "kills_per_game": 17.86
+  },
+  {
+    "player_id": 92,
+    "player_name": "ScreaM",
+    "games_played": 158,
+    "total_kills": 2819,
+    "total_deaths": 2395,
+    "kd_ratio": 1.18,
+    "kills_per_game": 17.84
+  }
+]

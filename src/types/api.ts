@@ -32,3 +32,13 @@ export interface PlayerResponse {
     summary: SummaryStats
     matches: MatchStats[]
 }
+
+export interface ProLeaderboardPlayer {
+    player_id: number
+    player_name: string
+    games_played: number
+    total_kills: number
+    total_deaths: number
+    kd_ratio: number | null
+    kills_per_game: number
+}
